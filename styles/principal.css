@@ -88,3 +88,13 @@ input::placeholder {
 .tela{
   display: flex;
 }
+
+.banner {
+  display: flex;
+  justify-content: center;
+}
+
+.banner img {
+  width: 70%;
+  height: 40%;
+}
