@@ -77,6 +77,12 @@ input::placeholder {
   padding: 0px 0px 0px 100px;
 }
 
+hr {
+ background-color:#a38b51;
+ height: 4px;
+ border: none;
+}
+
 .itens{
   width: 150px;
   padding: 13px;
@@ -95,6 +101,6 @@ input::placeholder {
 }
 
 .banner img {
-  width: 70%;
-  height: 40%;
+  width: 100%;
+  height: auto;
 }
