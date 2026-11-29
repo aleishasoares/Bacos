@@ -76,3 +76,24 @@ input::placeholder {
   margin: 0px;
   padding: 0px 0px 0px 100px;
 }
+
+.itens {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 150px;
+  height: 200px;
+  padding: 13px;
+  background-color: white;
+  border: solid 3px #d0b578;
+  border-radius: 10px;
+}
+
+.itens img { 
+  width: 50%;
+  height: 70%;
+}
+
+.todasasdiv {
+  display: flex;
+}
