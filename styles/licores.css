@@ -79,6 +79,10 @@ input::placeholder {
 
 hr {
  background-color:#a38b51;
+<<<<<<< HEAD
  height: 4px;
+=======
+ height:4px;
+>>>>>>> 3e27ea9b7740298d18adf5f41831205e971c6317
  border: none;
 }

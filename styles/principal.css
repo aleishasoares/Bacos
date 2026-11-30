@@ -95,12 +95,23 @@ hr {
   display: flex;
 }
 
-.banner {
+.banner1 {
   display: flex;
   justify-content: center;
 }
 
-.banner img {
+.banner1 img {
   width: 100%;
   height: auto;
+}
+
+.banner2 {
+  display: flex;
+  justify-content: center;
+}
+
+.banner2 img {
+margin-top: 7px;
+width: 100%;
+height: auto;
 }
