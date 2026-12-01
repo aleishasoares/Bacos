@@ -204,11 +204,24 @@ hr {
 
 #paginas {
   flex-wrap: nowrap;
-  overflow-x: auto;
-  justify-content: flex-start;
+  justify-content: space-evenly;
+  gap: 0;
 }
 
 #paginas > a {
-  flex: 0 0 auto;
+  flex: 1 1 0;
   white-space: nowrap;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  #paginas {
+    justify-content: flex-start;
+    gap: 4px;
+    overflow-x: auto;
+  }
+
+  #paginas > a {
+    flex: 0 0 auto;
+  }
 }
