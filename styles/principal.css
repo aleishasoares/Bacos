@@ -79,7 +79,7 @@ input::placeholder {
 
 hr {
  background-color:#a38b51;
- height: 4px;
+ height: 3px;
  border: none;
 }
 
@@ -124,15 +124,20 @@ hr {
 .banner1 img {
   width: 100%;
   height: auto;
+  padding-bottom: 100px;
 }
 
-.banner2 {
-  display: flex;
-  justify-content: center;
+h2 {
+  padding-left: 140px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 200;
+  color:#5a1724;
 }
 
-.banner2 img {
-margin-top: 7px;
-width: 100%;
-height: auto;
-}
+.linha{
+ background-color:#a38b51;
+ width: 85%;
+ height: 3px;
+text-align: center;
+margin:auto;
+ border: none;}
