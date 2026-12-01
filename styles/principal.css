@@ -159,6 +159,12 @@ margin:auto;
  border: none;
 }
 
+.preco {
+  color:#5a1724;
+  font-size: 20px;
+  font-weight: bold;
+}
+
 @media (max-width: 1200px) {
   #paginas {
     flex-wrap: wrap;
