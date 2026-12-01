@@ -114,9 +114,9 @@ hr {
   justify-content: center;
   gap: 100px;
   padding: 40px 32px;
-  margin-left: 50px;
-  margin-right: 50px;
-  background-color: #5a1724;
+  margin-left: 90px;
+  margin-right: 90px;
+  background-color: #e8d9bc;
   border-radius: 20px;
 }
 
@@ -124,15 +124,14 @@ hr {
   display: flex;
   justify-content: center;
   margin-left: 30px;
-  margin-right: 30px
+  margin-right: 30px;
+  padding-bottom: 30px;
+  padding-top: 20px;
 }
 
 .banner1 img {
   width: 100%;
   height: auto;
-  padding-bottom: 100px;
-  margin: 15px;
-  
 }
 
 h2 {
@@ -147,19 +146,19 @@ h1{
   font-family: Georgia, 'Times New Roman', Times, serif;
   font-weight: 100;
   font-size: 30px;
-  color:#5a1724;
+  color:#802234;
   padding-top: 30px;
 }
 
 .linha{
- background-color:#a38b51;
+ background-color:#d0b578;
  width: 85%;
  height: 3px;
 text-align: center;
 margin:auto;
- border: none;}
+ border: none;
+}
 
-/* Adaptacao para telas menores */
 @media (max-width: 1200px) {
   #paginas {
     flex-wrap: wrap;
@@ -261,4 +260,15 @@ margin:auto;
   .itens {
     width: min(100%, 280px);
   }
+}
+
+#paginas {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+}
+
+#paginas > a {
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
