@@ -124,3 +124,80 @@ hr {
   color: #5a1724;
   font-size: 36px;
 }
+/* Adaptacao do cabecalho e da compra para telas menores */
+@media (max-width: 1200px) {
+  #paginas {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  #paginas > a {
+    padding: 10px 16px;
+  }
+
+  .topo > img {
+    width: 180px;
+    height: auto;
+    padding: 0;
+  }
+
+  input {
+    width: min(70%, 900px);
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .topo {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .topo > img {
+    width: min(180px, 45vw);
+  }
+
+  input {
+    width: 100%;
+    max-width: 600px;
+  }
+
+  #paginas {
+    gap: 4px;
+    padding: 4px 8px;
+  }
+
+  #paginas > a {
+    padding: 9px 12px;
+    font-size: 16px;
+  }
+
+  .informacoes {
+    width: 100%;
+  }
+
+  .informacoes h2 {
+    font-size: clamp(24px, 6vw, 34px);
+  }
+
+  .preco {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .preco strong {
+    font-size: clamp(26px, 7vw, 36px);
+  }
+}
+
+@media (max-width: 480px) {
+  .topo {
+    padding: 12px;
+  }
+
+  #paginas > a {
+    padding: 8px 9px;
+    font-size: 14px;
+  }
+}
