@@ -134,6 +134,15 @@ h2 {
   color:#5a1724;
 }
 
+h1{
+  padding-left: 140px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-weight: 100;
+  font-size: 30px;
+  color:#5a1724;
+  padding-top: 30px;
+}
+
 .linha{
  background-color:#a38b51;
  width: 85%;
@@ -141,3 +150,4 @@ h2 {
 text-align: center;
 margin:auto;
  border: none;}
+
