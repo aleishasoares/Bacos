@@ -124,7 +124,7 @@ hr {
   color: #5a1724;
   font-size: 36px;
 }
-/* Adaptacao do cabecalho e da compra para telas menores */
+
 @media (max-width: 1200px) {
   #paginas {
     flex-wrap: wrap;
@@ -200,4 +200,15 @@ hr {
     padding: 8px 9px;
     font-size: 14px;
   }
+}
+
+#paginas {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+}
+
+#paginas > a {
+  flex: 0 0 auto;
+  white-space: nowrap;
 }
