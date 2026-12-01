@@ -108,23 +108,28 @@ hr {
   text-align: center;
 }
 
-.tela{
+.maisv{
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 100px;
   padding: 40px 32px;
+  
 }
 
 .banner1 {
   display: flex;
   justify-content: center;
+  margin-left: 30px;
+  margin-right: 30px
 }
 
 .banner1 img {
   width: 100%;
   height: auto;
   padding-bottom: 100px;
+  margin: 15px;
+  
 }
 
 h2 {
