@@ -84,15 +84,36 @@ hr {
 }
 
 .itens{
-  width: 150px;
-  padding: 13px;
+  width: 220px;
+  min-height: 320px;
+  padding: 18px;
   background-color: white;
   border: solid 3px #d0b578;
   border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.itens img {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+}
+
+.itens h4,
+.itens p {
+  text-align: center;
 }
 
 .tela{
   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+  padding: 40px 32px;
 }
 
 .banner1 {
