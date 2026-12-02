@@ -120,6 +120,15 @@ hr {
   border-radius: 20px;
 }
 
+.tela {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 100px;
+  padding: 40px 32px;
+  margin: 0 90px;
+}
+
 .banner1 {
   display: flex;
   justify-content: center;
@@ -188,6 +197,12 @@ margin:auto;
 
   .maisv {
     gap: 32px;
+    margin-left: 24px;
+    margin-right: 24px;
+  }
+
+  .tela {
+    gap: 100px;
     margin-left: 24px;
     margin-right: 24px;
   }
