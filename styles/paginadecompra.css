@@ -216,6 +216,7 @@ hr {
 
 @media (max-width: 768px) {
   #paginas {
+    display: flex;
     justify-content: flex-start;
     gap: 4px;
     overflow-x: auto;
