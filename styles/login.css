@@ -1,17 +1,33 @@
 body{
-    background-color: #faf1dd;
+    background-color: #e8d9bc;
 }
 
 #cadastro{
-    background-color: white;
+    background-color: #faf1dd;
     padding-top: 5px;
     padding-left: 350px;
     padding-right: 50px;
     padding-bottom: 30px;
     margin-left: 500px;
-    margin-right: 500px;     
+    margin-right: 500px;
+    border-radius: 10px;    
 }
 
 label{
     text-align: center;    
+}
+
+input{
+    background-color: #fffcf5;
+    border: none;
+    border-radius: 5px;
+}
+
+input:focus{
+    background-color: #e8d9bc;
+    outline: none;
+}
+
+input[type="radio"]:focus{
+    accent-color: #5a1724;
 }
