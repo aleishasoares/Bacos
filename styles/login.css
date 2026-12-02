@@ -4,4 +4,14 @@ body{
 
 #cadastro{
     background-color: white;
+    padding-top: 5px;
+    padding-left: 350px;
+    padding-right: 50px;
+    padding-bottom: 30px;
+    margin-left: 500px;
+    margin-right: 500px;     
+}
+
+label{
+    text-align: center;    
 }
