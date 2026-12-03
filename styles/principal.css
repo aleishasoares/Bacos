@@ -347,3 +347,44 @@ margin:auto;
     flex: 0 0 auto;
   }
 }
+
+.rodape {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  background-color: #5a1724;
+  padding: 36px max(24px, 8vw);
+}
+
+.rodape-logo {
+  position: absolute;
+  left: max(24px, 8vw);
+  display: block;
+  width: min(130px, 22vw);
+  height: auto;
+}
+
+.rodape input {
+  width: min(420px, 60%);
+  max-width: 420px;
+  margin-left: 0;
+  margin: 0;
+}
+
+@media (max-width: 600px) {
+  .rodape {
+    flex-direction: column;
+    padding: 28px 20px;
+  }
+
+  .rodape-logo {
+    position: static;
+    width: 110px;
+  }
+
+  .rodape input {
+    width: min(100%, 360px);
+  }
+}
