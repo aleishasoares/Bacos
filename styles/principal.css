@@ -1,4 +1,4 @@
-body{
+﻿body{
   background-color: #faf1dd;
 }
 
@@ -345,46 +345,55 @@ margin:auto;
 
   #paginas > a {
     flex: 0 0 auto;
-  }
+}
 }
 
+
 .rodape {
-  position: relative;
-  display: flex;
+  display: grid;
+  grid-template-columns: auto 1fr auto; 
   align-items: center;
-  justify-content: center;
   gap: 24px;
   background-color: #5a1724;
-  padding: 36px max(24px, 8vw);
+  padding: 36px max(24px, 5vw);
+  box-sizing: border-box;
+  width: 100%;
 }
 
 .rodape-logo {
-  position: absolute;
-  left: max(24px, 8vw);
+  position: static; 
   display: block;
   width: min(130px, 22vw);
+  min-width: 80px; 
   height: auto;
 }
 
 .rodape input {
-  width: min(420px, 60%);
-  max-width: 420px;
-  margin-left: 0;
+  position: static;
+  grid-column: 2;
+  justify-self: center;
+  width: 100%;        
+  max-width: 550px;  
+  box-sizing: border-box;
   margin: 0;
 }
 
-@media (max-width: 600px) {
+
+@media (max-width: 850px) {
   .rodape {
+    display: flex;
     flex-direction: column;
+    justify-content: center;
     padding: 28px 20px;
+    gap: 16px;
   }
 
   .rodape-logo {
-    position: static;
     width: 110px;
   }
 
   .rodape input {
-    width: min(100%, 360px);
+    width: 100%;
+    max-width: 450px;
   }
 }
