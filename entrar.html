@@ -10,14 +10,16 @@
     <div id="cadastro">
         <h1 class="titulo">Seja bem-vindo de volta!</h1>
         <div id="info1"> 
-            <form action="perfil.html" method="get">
+            <form action="index.html" method="get">
                 <label for="email" class="titulo">E-mail:</label><br>
                 <input type="email" name="campo" 
-                placeholder="di0nios@exemplo.com"><br><br>
+                placeholder="di0nios@exemplo.com"
+                required><br><br>
 
                 <label for="senha" class="titulo">Digite sua senha:</label><br>
                 <input type="password" name="campo" 
-                placeholder="dIo0ni2"><br><br>
+                placeholder="dIo0ni2"
+                required><br><br>
 
                 <p>entrar por telefone</p><br>
                 <label for="telefone" class="titulo">Telefone:</label><br>
@@ -31,9 +33,9 @@
            
                 <button type="submit">Entrar</button><br>
             </form><br><br>
-            <a href="login.html">Ainda não tenho conta</a>
+            <a href="login.html" class="saindo">Ainda não tenho conta</a>
         </div>
-       
     </div>
+    <script src="entrar.js"></script>
 </body>
 </html>
