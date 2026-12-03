@@ -8,6 +8,15 @@
   box-sizing: border-box;
 }
 
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+
 #paginas {
   display: flex;
   justify-content: center;
@@ -144,6 +153,7 @@ hr {
 }
 
 .carrossel-slides {
+  margin-top: 145px;
   display: flex;
   width: 200%;
   transition: transform 0.5s ease;
