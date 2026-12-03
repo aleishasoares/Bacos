@@ -1,5 +1,6 @@
 ﻿body{
   background-color: #faf1dd;
+  padding-top: 0px;
 }
 
 * {
@@ -8,11 +9,9 @@
   box-sizing: border-box;
 }
 
-header{
-    position: fixed;
+header {
+    position: sticky;
     top: 0;
-    left: 0;
-    width: 100%;
     z-index: 1000;
 }
 
@@ -153,7 +152,6 @@ hr {
 }
 
 .carrossel-slides {
-  margin-top: 145px;
   display: flex;
   width: 200%;
   transition: transform 0.5s ease;
