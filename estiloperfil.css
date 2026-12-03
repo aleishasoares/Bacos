@@ -1,0 +1,262 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background-color: #f8f0e9;
+color: #590d1c;
+}
+
+header {
+width: 100%;
+height: 115px;
+background-color: #510817;
+display: flex;
+align-items: center;
+justify-content: space-between;
+padding: 0 6%;
+}
+
+input {
+  display: block;       
+  margin: 10px auto;    
+  width: 80%;          
+  max-width: 400px;  
+  border-radius: 17px;
+  outline: none;
+  border: 1px solid #d1d5db;
+  width: 90%;
+  max-width: 900px;
+  background-color: #802234;
+  color: #d0b578;
+  border-color: #802234;
+
+  background-image: url('../imagens/lupa.png');
+  background-repeat: no-repeat;
+  background-position: 18px center;
+  background-size: 18px;
+  padding: 9px 15px 9px 48px;
+  margin: 0 auto 0 300px; 
+}
+
+input::placeholder {
+  color: #d0b578; 
+  opacity: 1;     
+}
+
+.logo {
+display: flex;
+align-items: center;
+}
+
+.logo img {
+width: 150px;
+height: auto;
+object-fit: contain;
+}
+
+.menu {
+display: flex;
+align-items: center;
+gap: 25px;
+}
+
+.menu a {
+color: white;
+text-decoration: none;
+font-size: 15px;
+}
+
+.menu a:hover {
+color: #dfc5a9;
+}
+
+.icones {
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+.icones img {
+width: 27px;
+height: 27px;
+object-fit: contain;
+}
+
+.areadoperfil {
+display: grid;
+grid-template-columns: 280px 1fr;
+gap: 40px;
+width: 90%;
+max-width: 1250px;
+margin: 50px auto;
+align-items: start;
+}
+
+.menu-lateral {
+width: 100%;
+background-color: #fffaf5;
+border: 1px solid #eadbd6;
+border-radius: 10px;
+overflow: hidden;
+}
+
+.perfil {
+text-align: center;
+padding: 30px 15px;
+border-bottom: 1px solid #eadbd6;
+}
+
+.foto {
+width: 115px;
+height: 115px;
+border-radius: 50%;
+border: 3px solid #690d20;
+object-fit: cover;
+}
+
+.nome {
+font-size: 23px;
+margin-top: 15px;
+color: #590d1c;
+}
+
+.boas-vindas {
+font-size: 13px;
+color: #80535a;
+margin-top: 8px;
+}
+
+.opcoes-conta {
+display: flex;
+flex-direction: column;
+}
+
+.opcao {
+display: flex;
+align-items: center;
+gap: 13px;
+padding: 17px 20px;
+color: #590d1c;
+text-decoration: none;
+font-size: 14px;
+border-bottom: 1px solid #f0e5df;
+transition: 0.2s;
+}
+
+.opcao span {
+font-size: 20px;
+width: 25px;
+text-align: center;
+}
+
+.opcao:hover {
+background-color: #f3e5df;
+}
+
+.opcao.ativa {
+background-color: #f3e5df;
+border-left: 4px solid #690d20;
+font-weight: bold;
+}
+
+.conteudo {
+width: 100%;
+min-width: 0;
+}
+;ultimo-pedido {
+width: 100%;
+margin-bottom: 40px;
+}
+
+.titulo-pedido {
+margin-bottom: 20px;
+}
+
+.titulo-pedido p {
+font-size: 14px;
+color: #967b78;
+margin-bottom: 8px;
+}
+
+.titulo-pedido h2 {
+font-size: 25px;
+color: #590d1c;
+}
+
+.pedido {
+display: flex;
+align-items: center;
+width: 100%;
+min-height: 220px;
+padding: 35px;
+background-color: #fffaf5;
+border: 1px solid #eadbd6;
+border-radius: 10px;
+}
+
+.mensagem-pedido h3 {
+font-size: 24px;
+margin-bottom: 12px;
+}
+
+.mensagem-pedido p {
+font-size: 15px;
+color: #80535a;
+line-height: 1.7;
+}
+
+.atividades {
+margin-top: 35px;
+}
+
+.atividades h2 {
+font-size: 23px;
+margin-bottom: 22px;
+color: #590d1c;
+}
+
+.cards-atividades {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.card {
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+min-height: 190px;
+padding: 25px 15px;
+background-color: #fffaf5;
+border: 1px solid #eadbd6;
+border-radius: 10px;
+text-decoration: none;
+color: #590d1c;
+transition: 0.3s;
+}
+
+.card:hover {
+background-color: #f3e5df;
+transform: translateY(-4px);
+}
+
+.icone-card {
+font-size: 32px;
+margin-bottom: 15px;
+}
+
+.card h3 {
+font-size: 16px;
+margin-bottom: 10px;
+}
+
+.card p {
+font-size: 13px;
+color: #80535a;
+line-height: 1.5;
+}
+
