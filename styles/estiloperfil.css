@@ -262,13 +262,3 @@ font-size: 13px;
 color: #80535a;
 line-height: 1.5;
 }
-<<<<<<< HEAD:styles/estiloperfil.css
-=======
-
-.fundo {width:  calc( 100% - 3cm);
-min-height: calc(100vh - 3cm);
-margin: 1cm auto;
-padding: 30px;
-background-color: #fffaf5;
-border-radius: 15px;}
->>>>>>> 9b52a746081c87fb3d4a6e3b2d6bc6a4c54ce2b5:estiloperfil.css
