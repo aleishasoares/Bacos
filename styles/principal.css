@@ -1,5 +1,6 @@
 ﻿body{
   background-color: #faf1dd;
+  padding-top: 0px;
 }
 
 * {
@@ -7,6 +8,13 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
 
 #paginas {
   display: flex;
@@ -358,6 +366,7 @@ margin:auto;
   padding: 12px max(24px, 5vw) !important;
   box-sizing: border-box !important;
   width: 100% !important;
+  
 }
 
 .rodape-logo {
@@ -367,11 +376,6 @@ margin:auto;
   flex-shrink: 0 !important;
 }
 
-.rodape input {
-  flex: 1 !important;
-  max-width: 1000px !important;
-  margin: 0 !important;
-}
 
 .rodape a {
   display: inline-flex !important;
@@ -384,12 +388,16 @@ margin:auto;
   width: 50px !important;
   height: 50px !important;
   object-fit: contain !important;
+
 }
 
 #sobrenos {
   color: #853c49;
   font-size: 25px;
   text-decoration: none;
+  
+
+
 }
 
 
@@ -401,8 +409,4 @@ margin:auto;
     gap: 16px !important;
   }
 
-  .rodape input {
-    width: 100% !important;
-    flex: 1 1 100% !important;
-  }
 }

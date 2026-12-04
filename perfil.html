@@ -1,82 +1,177 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>perfil</title>
-    <link rel="stylesheet" href="styles/styleperfil.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meu Perfil | Baccos</title>
+
+<link rel="stylesheet" href="estiloperfil.css">
 </head>
+
 <body>
-    <header> 
-        <nav class ="menu"> 
-            <a href="index.html#Inicio"></a>
-            <a href="sobrenos.html#sobre "></a>
-        </nav>
-        <section class="perfil">
- <img src="https://cdn-icons-png.flaticon.com/512/12225/12225881.png" width="140px" 
-alt="Foto do usuario"
+
+ <header>
+    <img src="imagens/logo-baccos.png" alt="">
+            <input type="text" placeholder="Hoje eu quero beber..." />
+        </div>
+    </header> 
+
+
+</header>
+
+<div class="fundo">
+
+<div class="areadoperfil">
+
+
+<!-- MENU LATERAL -->
+
+<aside class="menu-lateral">
+
+<div id="perfil">
+
+<img src="imagens/perfil.png"
+alt="Foto do usuário"
 class="foto">
 
-<h2 class="nome"
+<h2 id="nome"></h2>
 
 <p class="boas-vindas">
-Bem-vinda de volta! </p>
-<main>
+Bem-vinda de volta!
+</p>
 
-<section class="grupo">
+</div>
 
-<a href="#" class="opcao">
-<div class="icone">Carrinho</div>
-<span class="texto">Meu carrinho</span>
-<span class="seta"></span>
+
+<!-- OPÇÕES DA CONTA -->
+
+<nav class="opcoes-conta">
+
+<a href="paginadecompra.html" class="opcao">
+<img src="imagens/cpedidossemfundo9.png" width="100px" class="icone-opcao" alt="">
+Meus pedidos
 </a>
 
-<a href="#" class="opcao">
-<div class="icone">Estela</div>
-<span class="texto">Itens sugeridos para você</span>
-<span class="seta">seta</span>
+<a href="carrinho.html" class="opcao">
+<img src="imagens/carrinhosemfundo (2).png" width="100x" class="icone-opcao" alt="">
+Meu carrinho
 </a>
+
+<a href="vinhos.html" class="opcao">
+<img src="imagens/favoritos.png" width="100px" class="icone-opcao" alt="">
+Minha lista
+</a>
+
+<a href="#notificacoes" class="opcao">
+<img src="imagens/sinosemfundo.png" width="100px" class="icone-opcao" alt="">
+Notificações
+</a>
+
+<a href="login.html" class="opcao">
+<span></span>
+Sair da conta
+</a>
+
+</nav>
+
+</aside>
+
+
+<!-- CONTEÚDO PRINCIPAL -->
+
+<main class="conteudo" id="conta">
+    
+
+
+<!-- ÚLTIMO PEDIDO (tem que criar uma pagina nova)-->
+
+<section class="Sugestoes">
+
+<div class="titulo-pedido">
+
+<p>Minha conta</p>
+
+<h2>Sugestões</h2>
+
+</div>
+
+<div class="pedido">
+
+<div class="mensagem-pedido">
+
+<h3>Olá, Usuário!</h3>
+
+<p>
+Olá, úsuario! Explore nossas recomendações e encontre sua próxima escolha. Temos
+<a href="index.html"> <p> ótimas opções para você!</a>
+</p>
+
+</div>
+
+</div>
 
 </section>
 
-<a href="#" class="opcao">
-<div class="icone">Pessoa</div>
-<span class="texto">Informações pessoais</span>
-<span class="seta">Seta</span>
+
+<!-- ATIVIDADES FREQUENTES (falar com o povo pra ver se tira) -->
+
+<section class="atividades">
+
+<h2>Atividades mais frequentes</h2>
+
+<div class="cards-atividades">
+
+
+<a href="carrinho.html" class="card">
+
+<span class="icone-card"><img src="imagens/carrinhosemfundo (2).png" width="180px" alt=""></span>
+
+<h3>Meu carrinho</h3>
+
+<p>
+Confira os produtos adicionados
+ao seu carrinho.
+</p>
+
 </a>
 
-<a href="#" class="opcao">
-<div class="icone">Coracao</div>
-<span class="texto">Minha lista</span>
-<span class="seta">Seta</span>
+
+<a href="vinhos.html" class="card">
+
+<span class="icone-card"><img src="imagens/favoritos.png" width="180px" alt=""></span>
+
+<h3>Minha lista</h3>
+
+<p>
+Confira seus produtos favoritos.
+</p>
+
 </a>
 
-<a href="#" class="opcao">
-<div class="icone">DECIDIR</div>
-<span class="texto">Notificações</span>
-<span class="seta">seta</span>
-</a>
 
-<a href="#" class="opcao">
-<div class="icone">DECIDIR</div>
-<span class="texto">Privacidade e segurança</span>
-<span class="seta">Seta</span>
-</a>
+<a href="paginadecompra.html" class="card">
 
-<a href="#" class="opcao">
-<div class="icone">Telefone</div>
-<span class="texto">Central de atendimento</span>
-<span class="seta">sta</span>
-</a>
+<span class="icone-card"> <img src="imagens/cpedidossemfundo9.png" width="180px" alt=""></span>
+
+<h3>Meus pedidos</h3>
+
+<p>
+Acompanhe suas compras.
+</p>
+
+</a> 
+</div>
+
+
+</div>
 
 </section>
-
-
-<a href="#" class="sair">
-⇥ &nbsp; Sair da conta
-</a>
 
 </main>
-    </header>
+
+</div>
+</div>
+
 </body>
 </html>
