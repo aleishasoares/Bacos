@@ -6,7 +6,6 @@ body{
     background-attachment: fixed;
     opacity: 0;
     animation: aparecer 0.7s ease forwards;
-    font-family: ;
 }
 body.saindo {
     animation: desaparecer 0.7s ease forwards;

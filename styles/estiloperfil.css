@@ -108,6 +108,7 @@ overflow: hidden;
 .perfil {
 text-align: center;
 padding: 30px 15px;
+margin: 200px;
 border-bottom: 1px solid #eadbd6;
 }
 
@@ -267,5 +268,6 @@ line-height: 1.5;
 min-height: calc(100vh - 3cm);
 margin: 1cm auto;
 padding: 30px;
-border-radius: 15px;}
+border-radius: 15px;
+background-color: #fffaf5;}
 
