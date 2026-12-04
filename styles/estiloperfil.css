@@ -5,7 +5,7 @@ font-family: Arial, sans-serif;
 }
 
 body {
-background-image: url("imagens/fundobege.jpeg");
+background-image: url("../imagens/fundobege.jpeg");
 background-size: cover;
 background-position: center;
 background-attachment: fixed;
@@ -88,7 +88,7 @@ height: 27px;
 object-fit: contain;
 }
 
-.areadoperfil {
+.areadoperfil { 
 display: grid;
 grid-template-columns: 280px 1fr;
 gap: 40px;
@@ -267,6 +267,5 @@ line-height: 1.5;
 min-height: calc(100vh - 3cm);
 margin: 1cm auto;
 padding: 30px;
-background-color: #fffaf5;
 border-radius: 15px;}
 
