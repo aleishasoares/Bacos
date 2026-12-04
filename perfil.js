@@ -1,2 +1,2 @@
-const nome= localStorage.getItem("nome");
+const nome= localStorage.getItem("nomeUsuario");
 document.getElementById("nome").testContent=nome;
