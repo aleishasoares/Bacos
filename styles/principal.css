@@ -388,6 +388,7 @@ margin:auto;
   width: 50px !important;
   height: 50px !important;
   object-fit: contain !important;
+
 }
 
 #sobrenos {
@@ -408,8 +409,4 @@ margin:auto;
     gap: 16px !important;
   }
 
-  .rodape input {
-    width: 100% !important;
-    flex: 1 1 100% !important;
-  }
 }
