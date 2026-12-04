@@ -6,6 +6,7 @@ body{
     background-attachment: fixed;
     opacity: 0;
     animation: aparecer 0.7s ease forwards;
+    font-family: ;
 }
 body.saindo {
     animation: desaparecer 0.7s ease forwards;
@@ -71,7 +72,6 @@ input[type="radio"]:checked + label{
     color: #5a1724;
     cursor: pointer;
     border-bottom: 1px solid #f0e5df;
-    border-radius: 5px ;
 }
 
 button{
