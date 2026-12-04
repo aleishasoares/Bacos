@@ -22,17 +22,27 @@ document.getElementById("formulario").addEventListener("submit", function(e) {
     e.preventDefault();
     const nome = document.getElementById("nome").value;
     const sobrenome = document.getElementById("sobrenome").value;
-    const email = document.getElementById("email").value;
-    const telefone = document.getElementById("telefone").value;
-    const genero = document.querySelector('input[name="grupo"]:checked')?.value || "Não informado";
-    const data = document.getElementById("data").value;
 
     localStorage.setItem("nomeUsuario", nome);
     localStorage.setItem("sobrenomeUsuario", sobrenome);
-    localStorage.setItem("emailUsuario", email);
-    localStorage.setItem("telefoneUsuario", telefone);
-    localStorage.setItem("generoUsuario", genero);
-    localStorage.setItem("dataUsuario", data);
 
     window.location.href = "perfil.html";
+});
+
+const radios = document.querySelectorAll('#marcadores input');
+const marcador = document.querySelector('.indicador');
+let primeiroClique = true;
+radios.forEach(radio => {
+    radio.addEventListener('change', () => {
+        const label = document.querySelector(`label[for="${radio.id}"]`);
+
+        if (primeiroClique) {
+            marcador.classList.remove('animar');
+            primeiroClique = false;
+        } else {
+            marcador.classList.add('animar');
+        }
+        marcador.style.width = label.offsetWidth + 'px';
+        marcador.style.transform = `translateX(${label.offsetLeft}px)`;
+    });
 });
