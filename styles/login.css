@@ -30,7 +30,7 @@ body.saindo {
 #cadastro{
     width: 400px;
     font-size: 20px;
-    background-color: #faf1dd;
+    background-color: #fffaf5;
     padding-top: 30px;
     padding-left: 50px;
     padding-right: 50px;
@@ -44,14 +44,15 @@ body.saindo {
 
 input{
     font-size: 15px;
-    background-color: #fffcf5;
+    background-color: #ffffff;
     border: none;
     border-radius: 5px;
     padding: 13px;
+    border-bottom: 1px solid #f0e5df;
 }
 
 input:focus{
-    background-color: #e8d9bc;
+    background-color: #f3e5df;
     outline: none;
 }
 
@@ -64,11 +65,12 @@ input[type="radio"]:checked + label{
 }
 .marcador{
     display: inline-block;
-    padding: 10px 20px;
-    background-color: #e8d9bc;
+    padding: 10px 20px 10px 20px ;
+    margin: 5px 0px 5px -5px;
+    background-color:#f0e5df;
     color: #5a1724;
     cursor: pointer;
-    border-radius: 10px;
+    border-bottom: 1px solid #f0e5df;
 }
 
 button{
