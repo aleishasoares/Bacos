@@ -135,3 +135,121 @@ hr {
 .btn-proximo:hover {
   background: #5a1724;
 }
+
+.historia {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  padding: 32px 5%;
+background-color:  #fbe9dd;
+}
+
+.historiat {
+  flex: 1;
+}
+
+.historiat h2 {
+  font-size: 42px;
+  margin-bottom: 25px;
+  color: #570d1c;
+}
+
+.historiat p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #3b1018;
+}
+
+.himagem {
+  flex: 1.2;}
+  .himagem img {
+  width: 100%;
+  height: 275px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+ 
+.valores {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 30px;
+}
+
+.valores span {
+  flex: 1;
+  height: 1px;
+  background-color: #a38b51;
+}
+
+.valores h2 {
+  font-size: 38px;
+  color: #570d1c;
+  white-space: nowrap;
+  margin: 0 ;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.atividades {
+margin-top: 35px;
+}
+
+.atividades h2 {
+font-size: 23px;
+margin-bottom: 22px;
+color: #590d1c;
+}
+
+.cards-atividades {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+}
+
+.card {
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+min-height: 190px;
+padding: 25px 15px;
+background-color: #fffaf5;
+border: 1px solid #eadbd6;
+border-radius: 10px;
+text-decoration: none;
+color: #590d1c;
+transition: 0.3s;
+}
+
+.card:hover {
+background-color: #f3e5df;
+transform: translateY(-4px);
+}
+
+.icone-card {
+font-size: 32px;
+margin-bottom: 15px;
+}
+
+.card h2 {
+font-size: 20px;
+margin-bottom: 10px;
+}
+
+.card p {
+font-size: 13px;
+color: #80535a;
+line-height: 1.5;
+}
