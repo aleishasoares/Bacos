@@ -105,11 +105,14 @@ border-radius: 10px;
 overflow: hidden;
 }
 
-.perfil {
-text-align: center;
-padding: 30px 15px;
-margin: 200px;
-border-bottom: 1px solid #eadbd6;
+#perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  padding: 30px 15px;
+  border-bottom: 1px solid #eadbd6;
 }
 
 .foto {
@@ -120,7 +123,7 @@ border: 3px solid #690d20;
 object-fit: cover;
 }
 
-.nome {
+#nome {
 font-size: 23px;
 margin-top: 15px;
 color: #590d1c;
