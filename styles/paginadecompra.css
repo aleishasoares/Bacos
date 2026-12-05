@@ -121,13 +121,13 @@ main{
     width: 100px;
     height: 110px;
     object-fit: contain;
-    background-color: #eeeaff;
+    background-color: #ffffff;
     padding: 8px;
 }
 
 .imagem-principal {
     position: relative;
-    background-color: #eeeaff;
+    background-color: #ffffff;
     height: 490px;
     display: flex;
     justify-content: center;
@@ -233,6 +233,16 @@ main{
 
 .botao-comprar:hover{
   background-color: #3f0e18;
+}
+
+.miniatura {
+    overflow: hidden;
+    position: relative;
+}
+
+.miniatura img {
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
 }
 
 @media (max-width: 1200px) {
