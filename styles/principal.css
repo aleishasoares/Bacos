@@ -145,6 +145,15 @@ hr {
   margin: 0 90px;
 }
 
+.tela-vinhos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(0, 220px));
+}
+
+.tela-vinhos > .itens {
+  width: 100%;
+}
+
 .carrossel-container {
   position: relative;
   overflow: hidden;
