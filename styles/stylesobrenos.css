@@ -90,3 +90,48 @@ hr {
  height: 3px;
  border: none;
 }
+
+.carrossel-container {
+  position: relative;
+  overflow: hidden;
+  margin: 20px 30px 30px;
+}
+
+.carrossel-slides {
+  display: flex;
+  width: 200%;
+  transition: transform 0.5s ease;
+}
+
+.banner {
+  flex: 0 0 50%;
+}
+
+.banner img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.btn-anterior,
+.btn-proximo {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  background: rgba(90, 23, 36, 0.8);
+  color: #fff;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.btn-anterior { left: 16px; }
+.btn-proximo { right: 16px; }
+
+.btn-anterior:hover,
+.btn-proximo:hover {
+  background: #5a1724;
+}
