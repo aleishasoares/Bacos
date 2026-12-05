@@ -191,17 +191,6 @@ background-color:  #fbe9dd;
   margin: 0 ;
 }
 
-
-
-
-
-
-
-
-
-
-
-
 .atividades {
 margin-top: 35px;
 }
@@ -253,3 +242,93 @@ font-size: 13px;
 color: #80535a;
 line-height: 1.5;
 }
+
+.diferencial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 30px 3.5%;
+  background-color: #fbe9dd;
+}
+
+.difimagem {
+  flex: 1;
+}
+
+.difimagem img {
+  width: 100%;
+  height: 245px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.diftexto {
+  flex: 1;
+}
+
+.diftexto h2 {
+  font-size: 40px;
+  margin-bottom: 25px;
+  color: #570d1c;
+}
+
+
+.diftexto p {
+  font-size: 19px;
+  line-height: 1.5;
+  color: #3b1018;
+}
+
+
+.rodape {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 55px !important;
+  background-color: #5a1724 !important;
+  padding: 12px max(24px, 5vw) !important;
+  box-sizing: border-box !important;
+  width: 100% !important;
+  
+}
+
+.rodape-logo {
+  display: block !important;
+  width: 110px !important;
+  height: auto !important;
+  flex-shrink: 0 !important;
+}
+
+
+.rodape a {
+  display: inline-flex !important;
+  flex-shrink: 0 !important;
+  margin-left: 35px !important;
+}
+
+.rodape a img {
+  display: block !important;
+  width: 50px !important;
+  height: 50px !important;
+  object-fit: contain !important;
+
+}
+
+#sobrenos {
+  color: #853c49;
+  font-size: 25px;
+  text-decoration: none;
+  
+
+
+}
+
+
+
+
+
+
+
+
