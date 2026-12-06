@@ -18,7 +18,7 @@ document.querySelectorAll("a").forEach(link => {
 });
 
 
-document.getElementById("formulario").addEventListener("submit", function(e) {
+document.getElementById("formulario")?.addEventListener("submit", function(e) {
     e.preventDefault();
     const nome = document.getElementById("nome").value;
     const sobrenome = document.getElementById("sobrenome").value;

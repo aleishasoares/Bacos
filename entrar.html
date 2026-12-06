@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,12 +18,12 @@
                 placeholder="Dionisio" required><br><br>
                 
                 <label for="email" class="titulo">E-mail:</label><br>
-                <input type="email" name="campo" 
+                <input type="email" id="email" name="email" 
                 placeholder="di0nios@exemplo.com"
                 required><br><br>
 
                 <label for="senha" class="titulo">Digite sua senha:</label><br>
-                <input type="password" name="campo" 
+                <input type="password" id="senha" name="senha" 
                 placeholder="dIo0ni2"
                 required><br><br>
 
@@ -32,16 +32,14 @@
                 <input
                 type="text"id="telefone"name="telefone"
                 placeholder="(00)0000-0000"
-                maxlength="10"
+                maxlength="14"
                 inputmode="numeric"
-                pattern="(\d{2}\)\d{4}\-\d{4}"><br><br>
-            </div>
-           
+                pattern="\([0-9]{2}\)[0-9]{4}-[0-9]{4}"><br><br>
                 <button type="submit">Entrar</button><br>
             </form><br><br>
             <a href="login.html" class="saindo">Ainda não tenho conta</a>
         </div>
     </div>
-    <script src="entrar.js"></script>
+    <script src="JS/entrar.js"></script>
 </body>
 </html>
