@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 ﻿body{
+=======
+body{
+>>>>>>> de4d2ad889ed95306c799d77bfb1e5de0910356c
   background-color: #faf1dd;
   padding-top: 0px;
 }
@@ -366,6 +370,7 @@ margin:auto;
 }
 
 .rodape {
+<<<<<<< HEAD
   display: flex !important;
   flex-direction: row !important;
   align-items: center !important;
@@ -418,4 +423,102 @@ margin:auto;
     gap: 16px !important;
   }
 
+=======
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background-color: #5a1724 !important;
+    padding: 12px max(24px, 5vw) !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+}
+
+.rodape-logo {
+    display: block !important;
+    width: 110px !important;
+    height: auto !important;
+    flex-shrink: 0 !important;
+}
+
+#sobrenos {
+    color: #853c49;
+    font-size: 25px;
+    text-decoration: none;
+    margin: 0 !important;
+}
+
+.redes-sociais {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+}
+
+.redes-sociais a {
+    display: inline-flex !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+}
+
+.redes-sociais a img {
+    display: block !important;
+    width: 50px !important;
+    height: 50px !important;
+    object-fit: contain !important;
+}
+
+@media (max-width: 850px) {
+    .rodape {
+        flex-direction: column !important;
+        justify-content: center !important;
+        padding: 16px 20px !important;
+        gap: 16px !important;
+    }
+}
+
+.rodape-buscar {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background-color: #5a1724 !important;
+    padding: 12px max(24px, 5vw) !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+    gap: 20px !important;
+}
+
+.rodape-logo {
+    display: block !important;
+    width: 110px !important;
+    height: auto !important;
+    flex-shrink: 0 !important;
+}
+
+.redes-sociais {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+    flex-shrink: 0 !important;
+}
+
+.redes-sociais a {
+    display: inline-flex !important;
+    margin: 0 !important;
+}
+
+.redes-sociais a img {
+    display: block !important;
+    width: 50px !important;
+    height: 50px !important;
+    object-fit: contain !important;
+}
+
+@media (max-width: 850px) {
+    .rodape-buscar {
+        flex-direction: column !important;
+        justify-content: center !important;
+        padding: 16px 20px !important;
+    }
+>>>>>>> de4d2ad889ed95306c799d77bfb1e5de0910356c
 }
