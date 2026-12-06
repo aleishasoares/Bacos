@@ -1,4 +1,6 @@
 body{
+    display: flex;
+    justify-content: center;
     background-image: url("../imagens/findo_login2.png");
     background-size: cover;
     background-position: center;
@@ -27,19 +29,25 @@ body.saindo {
     }
 }
 
-#cadastro{
+#cadastro {
     width: 400px;
     font-size: 20px;
     background-color: #fffaf5;
-    padding-top: 30px;
-    padding-left: 50px;
-    padding-right: 50px;
-    padding-bottom: 40px;
-    margin-left: 700px;
-    margin-right: 700px;
+    padding: 30px 50px 40px;
     margin-top: 40px;
-    border-radius: 20px; 
-    text-align: center;  
+    border-radius: 20px;
+    text-align: center;
+    zoom: 1;
+}
+@media (max-width: 600px) {
+    #cadastro {
+        zoom: 0.85;
+    }
+}
+@media (max-width: 400px) {
+    #cadastro {
+        zoom: 0.7;
+    }
 }
 
 input{
