@@ -26,7 +26,7 @@ input {
   display: block;       
   margin: 10px auto;    
   width: 80%;          
-  max-width: 400px;  
+  max-width: 900px;  
   border-radius: 17px;
   outline: none;
   border: 1px solid #d1d5db;
@@ -40,7 +40,7 @@ input {
   background-repeat: no-repeat;
   background-position: 18px center;
   background-size: 18px;
-  padding: 9px 15px 9px 48px;
+  padding: 9px 15px 9px 40px;
   margin: 0 auto 0 300px; 
 }
 
