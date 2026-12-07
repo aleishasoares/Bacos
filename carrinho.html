@@ -1,114 +1,125 @@
+
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Espumantes</title>
     <link rel="stylesheet" href="styles/carrinho.css">
     <link rel="icon" href="imagens/favicon.png" type="image/png">
-
 </head>
 <body>
     <header>
-    <div class="cabecalho">
-        <div class="topo">
-            <img src="imagens/logo-baccos.png" alt="">
-            <input type="text" placeholder="Hoje eu quero beber..." />
-        </div>
-        <nav class="navegacao">
-            <hr>
-            <div id="paginas">
-                <a href="index.html">Início</a>
-                <a href="vinhos.html">Vinhos</a>
-                <a href="champanhes.html">Champanhes</a>
-                <a href="espumantes.html">Espumantes</a>
-                <a href="whiskys.html">Whiskys</a>
-                <a href="vodkas.html">Vodkas</a>
-                <a href="licores.html">Licores</a>
+        <div class="cabecalho">
+            <div class="topo">
+                <img src="imagens/logo-baccos.png" alt="">
+                <input type="text" placeholder="Hoje eu quero beber..." />
             </div>
-             <hr>
-        </nav>
-    </div>
+            <nav class="navegacao">
+                <hr>
+                <div id="paginas">
+                    <a href="index.html">Início</a>
+                    <a href="vinhos.html">Vinhos</a>
+                    <a href="champanhes.html">Champanhes</a>
+                    <a href="espumantes.html">Espumantes</a>
+                    <a href="whiskys.html">Whiskys</a>
+                    <a href="vodkas.html">Vodkas</a>
+                    <a href="licores.html">Licores</a>
+                </div>
+                <hr>
+            </nav>
+        </div>
     </header>
-
-    <div id="meucarrinho">
-        <h1>Meu Carrinho</h1>
-        <table id="tabela">
-            <tr id="cabecalho">
-                <th><h3>Produto</h3></th>
-                <th><h3>Valor por unidade</h3></th>
-                <th><h3>Quantidade</h3></th>
-                <th><h3>Total</h3></th>
-            </tr>
-    <tr>    
-    <td class="produto">
-        <img src="img_bebidas/BBallena sem fundo.png" alt="BEBIDA BALLENA">
-        <h4>BALLENA</h4>
-        <p>Licor cremoso</p>
-        <p>Brasil | 750 ml</p>
-    </td>
-    <td>
-        <h4 class="valor">R$ 149,99</h4>
-    </td>
-    <td>
-        <button class="quantidade">1</button>
-    </td>
-    <td>
-        <h4>R$ 149,99</h4>
-    </td>
-    </tr>
-    <tr>
-        <td class="produto">
-            <img src="img_bebidas/macllan12 sem fundo.png" alt="WHISKY MACCLAN 12">
-            <h4>MACCLAN 12</h4>
-            <p>Whisky</p>
-            <p>Escócia | 700 ml</p>
-        </td>
-        <td>
-            <h4 class="valor">R$ 0,00</h4>
-        </td>
-        <td>
-            <button class="quantidade">1</button>
-        </td>
-        <td>
-            <h4>R$ 0,00</h4>
-        </td>
-    </tr>
-    <tr>
-        <td class="produto">
-            <img src="img_bebidas/chandon sem fundo.png" alt="ESPUMANTE CHANDON">
-            <h4>CHANDON</h4>
-            <p>Espumante</p>
-            <p>França | 787 ml</p>
-        </td>
-        <td>
-            <h4 class="valor">R$ 0,00</h4>
-        </td>
-        <td>
-            <button class="quantidade">1</button>
-        </td>
-        <td>
-            <h4>R$ 0,00</h4>
-        </td>
-    </tr>
-    <tr>
-    <td class="produto">
-        <img src="img_bebidas/chivas 18 sem fundo.png" alt="WHISKY CHIVAS REGAL">
-        <h4>CHIVAS 18</h4>
-        <p>Whisky</p>
-        <p>Escócia | 750 ml</p>
-    </td>
-    <td>
-        <h4 class="valor">R$ 0,00</h4>
-    </td>
-    <td>
-        <button class="quantidade">1</button>
-    </td>
-    <td>
-        <h4>R$ 0,00</h4>
-    </td>
-    </tr>
+    <div id="tela">
+        <div id="meucarrinho">
+            <h1>Meu Carrinho</h1>
+            <table id="tabela">
+                <tr id="cabecalho">
+                    <th><h3>Produto</h3></th>
+                    <th><h3>Valor por unidade</h3></th>
+                    <th><h3>Quantidade</h3></th>
+                    <th><h3>Total</h3></th>
+                </tr>
+                <tr>
+                    <td class="produto">
+                        <img src="img_bebidas/BBallena sem fundo.png" alt="BEBIDA BALLENA">
+                        <h4>BALLENA</h4>
+                        <p>Licor cremoso</p>
+                        <p>Brasil | 750 ml</p>
+                    </td>
+                    <td class="valor">
+                        <h4>R$ 149,99</h4>
+                    </td>
+                    <td class="quantidade">
+                        <button>1</button>
+                    </td>
+                    <td class="total">
+                        <h4>R$ 149,99</h4>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="produto">
+                        <img src="img_bebidas/macllan12 sem fundo.png" alt="WHISKY MACCLAN 12">
+                        <h4>MACCLAN 12</h4>
+                        <p>Whisky</p>
+                        <p>Escócia | 700 ml</p>
+                    </td>
+                    <td class="valor">
+                        <h4>R$ 0,00</h4>
+                    </td>
+                    <td class="quantidade">
+                        <button>1</button>
+                    </td>
+                    <td class="total">
+                        <h4>R$ 0,00</h4>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="produto">
+                        <img src="img_bebidas/chandon sem fundo.png" alt="ESPUMANTE CHANDON">
+                        <h4>CHANDON</h4>
+                        <p>Espumante</p>
+                        <p>França | 787 ml</p>
+                    </td>
+                    <td class="valor">
+                        <h4>R$ 0,00</h4>
+                    </td>
+                    <td class="quantidade">
+                        <button>1</button>
+                    </td>
+                    <td class="total">
+                        <h4>R$ 0,00</h4>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="produto">
+                        <img src="img_bebidas/chivas 18 sem fundo.png" alt="WHISKY CHIVAS REGAL">
+                        <h4>CHIVAS 18</h4>
+                        <p>Whisky</p>
+                        <p>Escócia | 750 ml</p>
+                    </td>
+                    <td class="valor">
+                        <h4>R$ 0,00</h4>
+                    </td>
+                    <td class="quantidade">
+                        <button>1</button>
+                    </td>
+                    <td class="total">
+                        <h4>R$ 0,00</h4>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div id="resumo">
+            <h2>Resumo do pedido</h2>
+            <div id="form">
+                <p>Subtotal: R$ 149,99</p>
+                <p>Frete: R$ 0,00</p>
+                <p>Total: R$ 149,99</p>
+                <button id="finalizar">Finalizar Compra</button>
+            </div>
+        </div>
     </div>
-
 </body>
 </html>
+

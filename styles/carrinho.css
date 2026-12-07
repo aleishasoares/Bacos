@@ -5,7 +5,11 @@ body {
 * {
   margin: 0;
   padding: 0;
-  box-sizing: border-box;
+  box-sizing: border-box
+}
+#tela {
+    display: flex;
+    align-items: center;
 }
 
 header {
@@ -91,44 +95,77 @@ hr {
 }
 
 #meucarrinho {
-  color: #50101c;
-  margin: 20px auto;
-  width: 80%;
-  max-width: 800px;
-  padding: 20px;
-  border-radius: 10px;
-  grid-template-areas:
-  "header header"
-  "tabela main"
-  "footer footer";
+    color: #50101c;
+    margin-left: 20px;
+    width: 80%;
+    max-width: 800px;
+    padding: 20px;
+    font-size: 20px;
 }
 
 #tabela {
-  width: 100%;
-  border-collapse: collapse;
-  color: #50101c;
-  background-color: #e8d9bc;
-  padding: 10px;
+    border-collapse: separate;
+    border-spacing: 10px;
+    width: 100%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    color: #50101c;
+    background-color: #e8d9bc;
 }
-#tabela th, #tabela td{
-  padding: 10px;
-  text-align: center;
-  border-bottom: none;
+
+#tabela th, #tabela td {
+    padding: 10px;
+    text-align: center;
+    vertical-align: middle;
 }
+
 #tabela img {
-  width: 100px;
-  height: auto;
-  border-radius: 5px;
+    width: 100px;
+    height: auto;
+    border-radius: 5px;
 }
 
 #cabecalho {
-  background-color: #6f5650;
-  color: #d0b578;
-  font-weight: bold;
+    background-color: #6f5650;
+    color: #d0b578;
+    font-weight: bold;
 }
-#seletores {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  background-color: #6f5650;
+
+
+.produto {
+    width: 40%;
+    padding: 20px;
+}
+
+.valor {
+    width: 20%;
+    padding: 20px;
+    fornt-weight: bold;
+    font-size: 25px;
+}
+
+.quantidade {
+    width: 15%;
+    padding: 20px;
+}
+
+.total {
+    width: 25%;
+    padding: 20px;
+    fornt-weight: bold;
+    font-size: 25px;
+}
+
+#resumo{
+    margin-top: 20px;
+    text-align: right;
+    font-size: 20px;
+    color: #50101c;
+}
+#form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 10px;
+    background-color: #c4aa76;
 }
