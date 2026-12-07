@@ -29,9 +29,11 @@
             </nav>
         </div>
     </header>
+
     <div id="tela">
         <div id="meucarrinho">
             <h1>Meu Carrinho</h1>
+
             <table id="tabela">
                 <tr id="cabecalho">
                     <th><h3>Produto</h3></th>
@@ -39,6 +41,7 @@
                     <th><h3>Quantidade</h3></th>
                     <th><h3>Total</h3></th>
                 </tr>
+
                 <tr>
                     <td class="produto">
                         <img src="img_bebidas/BBallena sem fundo.png" alt="BEBIDA BALLENA">
@@ -52,16 +55,17 @@
                         <h4>R$ 149,99</h4>
                     </td>
                     <td class="quantidade">
-                       <div class="contador">
-                            <button class="diminuir">-</button>
+                        <div class="contador">
+                            <button class="diminuir" type="button">-</button>
                             <span class="numero">1</span>
-                            <button class="aumentar">+</button>
+                            <button class="aumentar" type="button">+</button>
                         </div>
                     </td>
                     <td class="total">
                         <h4>R$ 149,99</h4>
                     </td>
                 </tr>
+
                 <tr>
                     <td class="produto">
                         <img src="img_bebidas/macllan12 sem fundo.png" alt="WHISKY MACCLAN 12">
@@ -76,15 +80,16 @@
                     </td>
                     <td class="quantidade">
                         <div class="contador">
-                            <button class="diminuir">-</button>
+                            <button class="diminuir" type="button">-</button>
                             <span class="numero">1</span>
-                            <button class="aumentar">+</button>
+                            <button class="aumentar" type="button">+</button>
                         </div>
                     </td>
                     <td class="total">
-                        <h4>R$ 0,00</h4>
+                        <h4>R$ 987,99</h4>
                     </td>
                 </tr>
+
                 <tr>
                     <td class="produto">
                         <img src="img_bebidas/chandon sem fundo.png" alt="ESPUMANTE CHANDON">
@@ -99,15 +104,16 @@
                     </td>
                     <td class="quantidade">
                         <div class="contador">
-                            <button class="diminuir">-</button>
+                            <button class="diminuir" type="button">-</button>
                             <span class="numero">1</span>
-                            <button class="aumentar">+</button>
+                            <button class="aumentar" type="button">+</button>
                         </div>
                     </td>
                     <td class="total">
                         <h4>R$ 136,80</h4>
                     </td>
                 </tr>
+
                 <tr>
                     <td class="produto">
                         <img src="img_bebidas/chivas 18 sem fundo.png" alt="WHISKY CHIVAS REGAL">
@@ -122,27 +128,31 @@
                     </td>
                     <td class="quantidade">
                         <div class="contador">
-                            <button class="diminuir">-</button>
+                            <button class="diminuir" type="button">-</button>
                             <span class="numero">1</span>
-                            <button class="aumentar">+</button>
+                            <button class="aumentar" type="button">+</button>
                         </div>
                     </td>
                     <td class="total">
-                        <h4>R$ 0,00</h4>
+                        <h4>R$ 226,40</h4>
                     </td>
                 </tr>
             </table>
         </div>
+
         <div id="resumo">
             <h2>Resumo do pedido</h2>
             <div id="form">
-                <p>Subtotal:  R$ 149,99
+                <p>Subtotal: R$ 1.501,18</p>
                 <p>Frete: R$ 0,00</p>
-                <p>Total: R$ 149,99</p>
-                <button id="finalizar">Finalizar Compra</button>
+                <p>Total: R$ 1.501,18</p>
+                <a href="finalizarcompra.html">
+                    <button id="finalizar">Finalizar Compra</button>
+                </a>
             </div>
         </div>
     </div>
+
     <script src="JS/carrinho.js"></script>
 </body>
 </html>
