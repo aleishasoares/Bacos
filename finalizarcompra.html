@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Finalizar compra | Baccos Adega</title>
+
+    <link rel="stylesheet" href="styles/finalizarcompra.css">
+    <link rel="icon" href="imagens/favicon.png" type="image/png">
+</head>
+
+<body>
+
+    <header>
+        <div class="topo">
+            <a href=".index.html">
+                <img src="imagens/logo-baccos.png" alt="Baccos Adega">
+            </a>
+        </div>
+
+        <nav class="navegacao">
+            <div id="paginas">
+                <a href="index.html">Início</a>
+                <a href="vinhos.html">Vinhos</a>
+                <a href="champanhes.html">Champanhes</a>
+                <a href="espumantes.html">Espumantes</a>
+                <a href="whiskys.html">Whiskys</a>
+                <a href="vodkas.html">Vodkas</a>
+                <a href="licores.html">Licores</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <div class="titulo-pagina">
+            <h2>Revise seu pedido</h2>
+            <p>Confira os detalhes antes de concluir a compra.</p>
+        </div>
+
+        <div class="conteudo">
+
+            <section class="resumo">
+
+                <h3>Resumo do pedido</h3>
+
+                <div class="produto">
+                    <div class="imagem-produto">
+                        <img id="imagemProduto" src="" alt="Imagem do produto">
+                    </div>
+
+                    <div class="detalhes-produto">
+                        <h4 id="nomeProduto">Carregando produto...</h4>
+
+                        <p>Quantidade:
+                            <span id="quantidadeProduto">1</span>
+                        </p>
+
+                        <p>Preço unitário:
+                            <strong id="precoUnitario">R$ 0,00</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="valores">
+                    <div>
+                        <span>Subtotal</span>
+                        <strong id="subtotal">R$ 0,00</strong>
+                    </div>
+
+                    <hr>
+
+                    <div class="total">
+                        <span>Total dos produtos</span>
+                        <strong id="total">R$ 0,00</strong>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="pagamento">
+
+                <h3>Forma de pagamento</h3>
+
+                <p class="orientacao">
+                    Escolha uma opção:
+                </p>
+
+                <label class="opcao-pagamento">
+                    <input type="radio" name="pagamento" value="Pix" checked>
+                    <span>Pix</span>
+                </label>
+
+                <label class="opcao-pagamento">
+                    <input type="radio" name="pagamento" value="Cartão">
+                    <span>Cartão de crédito</span>
+                </label>
+
+                <button type="button" id="finalizar">
+                    Finalizar compra
+                </button>
+
+                <p id="mensagem" aria-live="polite"></p>
+
+                <a class="voltar" href="javascript:history.back()">
+                    Voltar à página do produto
+                </a>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+        <img class="rodape-logo" src="imagens/logo-baccos.png" alt="Baccos Adega">
+        
+        <div class="redes-sociais">
+        <a href=""><img src="imagens/facebook (1).png" alt=""></a>
+        <a href=""><img src="imagens/instagram (1).png" alt=""></a>
+        <a href=""><img src="imagens/youtube (1).png" alt=""></a>
+        </div>
+    </footer>
+
+    <script src="JS/finalizarcompra.js"></script>
+
+</body>
+</html>

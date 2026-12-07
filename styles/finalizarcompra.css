@@ -1,0 +1,372 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf1dd;
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    color: #474747;
+}
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #5a1724;
+    padding: 12px;
+}
+
+.topo > img {
+    display: block;
+    width: 130px;
+    height: auto;
+    max-width: 100%;
+    padding: 0;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+hr {
+    background-color: #a38b51;
+    height: 4px;
+    border: none;
+    margin: 0;
+}
+
+#paginas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+    font-size: 20px;
+    background-color: #802234;
+    padding: 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+#paginas a {
+    color: #d0b578;
+    text-decoration: none;
+    padding: 10px 32px;
+    transition: 0.3s;
+}
+
+#paginas a:hover {
+    color: #a38b51;
+    background-color: #6b202e;
+}
+
+.navegacao {
+    border-top: 4px solid #a38b51;
+}
+
+main {
+    flex: 1;
+    width: 100%;
+    max-width: 1150px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+.titulo-pagina {
+    margin-bottom: 25px;
+}
+
+.titulo-pagina h2 {
+    color: #5a1724;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.titulo-pagina p {
+    color: #929194;
+    font-size: 15px;
+}
+
+.conteudo {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.resumo,
+.pagamento {
+    background-color: #ffffff;
+    border: 1px solid #e2d8c4;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.resumo h3,
+.pagamento h3 {
+    color: #5a1724;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+.produto {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.imagem-produto {
+    width: 120px;
+    height: 140px;
+    flex-shrink: 0;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.imagem-produto img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.detalhes-produto h4 {
+    color: #5a1724;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.detalhes-produto p {
+    color: #777;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.detalhes-produto strong {
+    color: #5a1724;
+}
+
+.valores {
+    margin-top: 22px;
+}
+
+.valores div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+    font-size: 15px;
+}
+
+.valores hr {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin: 18px 0;
+}
+
+.valores .total {
+    color: #5a1724;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+.orientacao {
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.opcao-pagamento {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.opcao-pagamento input {
+    accent-color: #802234;
+    width: 17px;
+    height: 17px;
+}
+
+.opcao-pagamento span {
+    color: #474747;
+}
+
+.aviso {
+    color: #777;
+    background-color: #faf1dd;
+    border-left: 4px solid #a38b51;
+    padding: 12px;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+#finalizar {
+    width: 100%;
+    padding: 16px;
+    background-color: #5a1724;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+#finalizar:hover {
+    background-color: #3f0e18;
+}
+
+#mensagem {
+    margin-top: 15px;
+    color: #5a1724;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.voltar {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #802234;
+    font-size: 14px;
+}
+
+.rodape {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    background-color: #5a1724 !important;
+    padding: 12px max(24px, 5vw) !important;
+    box-sizing: border-box !important;
+    width: 100% !important;
+}
+
+.rodape-logo {
+    display: block !important;
+    width: 110px !important;
+    height: auto !important;
+    flex-shrink: 0 !important;
+}
+
+#sobrenos {
+    color: #853c49;
+    font-size: 25px;
+    text-decoration: none;
+    margin: 0 !important;
+}
+
+.redes-sociais {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+}
+
+.redes-sociais a {
+    display: inline-flex !important;
+    flex-shrink: 0 !important;
+    margin: 0 !important;
+}
+
+.redes-sociais a img {
+    display: block !important;
+    width: 50px !important;
+    height: 50px !important;
+    object-fit: contain !important;
+}
+
+@media (max-width: 900px) {
+    .topo img {
+        width: 150px;
+    }
+
+    .topo h1 {
+        font-size: 21px;
+    }
+
+    #paginas {
+        flex-wrap: wrap;
+    }
+
+    #paginas a {
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+
+    .conteudo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .topo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .topo h1 {
+        text-align: center;
+        font-size: 21px;
+    }
+
+    #paginas {
+        justify-content: flex-start;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+    }
+
+    #paginas a {
+        flex: 0 0 auto;
+        white-space: nowrap;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    .titulo-pagina h2 {
+        font-size: 25px;
+    }
+
+    .resumo,
+    .pagamento {
+        padding: 18px;
+    }
+
+    .produto {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .imagem-produto {
+        width: 95px;
+        height: 115px;
+    }
+
+    .detalhes-produto h4 {
+        font-size: 16px;
+    }
+
+    .valores .total {
+        font-size: 16px;
+    }
+
+    .rodape {
+        flex-direction: column;
+        text-align: center;
+    }
+}
