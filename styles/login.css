@@ -1,8 +1,6 @@
-
 * {
     box-sizing: border-box;
 }
-
 body {
     min-height: 100vh;
     margin: 0;
@@ -12,9 +10,9 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-attachment: fixed;
-
     opacity: 0;
     animation: aparecer 0.7s ease forwards;
+    cursor: default;
 }
 
 body.saindo {
@@ -44,10 +42,8 @@ body.saindo {
     max-width: 500px;
     font-size: 20px;
     background-color: #fffaf5;
-
     padding: 30px 40px 40px;
     margin: 20px auto;
-
     border-radius: 20px;
     text-align: center;
 }
@@ -61,18 +57,17 @@ input:not([type="radio"]) {
     border-radius: 5px;
     padding: 13px;
     border-bottom: 1px solid #f0e5df;
+    cursor: text;
 }
-
 input:focus {
     background-color: #f3e5df;
-    outline: none;
+    outline: 2px solid #5a1724;
+    outline-offset: 2px;
 }
-
-
 input:checked + .marcador {
     color: #ffffff;
+    background-color: #420f19;
 }
-
 input[type="radio"] {
     display: none;
 }
@@ -83,60 +78,60 @@ input[type="radio"] {
     width: 100%;
     margin: 0 auto;
 }
-
 #marcadores > .titulo {
     display: block;
     margin-bottom: 10px;
 }
-
 .marcador {
     position: relative;
     z-index: 1;
     display: inline-block;
     padding: 10px 12px;
     margin: 5px 0;
-
     background-color: transparent;
     color: #5a1724;
     cursor: pointer;
     border-bottom: 1px solid #f0e5df;
     font-size: 13px;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
-
+.marcador:hover {
+    background-color: #f3e5df;
+    cursor: pointer;
+}
 .indicador {
     position: absolute;
     z-index: 0;
     background-color: #420f19;
-
     height: 35px;
-    top: 42px;
+    top: 45px;
     left: 0;
     width: 0;
-
     border-bottom: 1px solid #f0e5df;
 }
-
 .indicador.animar {
     transition: transform 0.4s ease, width 0.4s ease;
 }
-
 
 button {
     background-color: #5a1724;
     color: #fffcf5;
     border: none;
     border-radius: 10px;
-    padding: 10px;
+    padding: 12px;
     width: 120px;
     font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
 }
-
-button:focus,
+button:focus-visible,
 button:hover {
     background-color: #420f19;
     cursor: pointer;
 }
-
+button:active {
+    transform: scale(0.96);
+}
 
 .titulo {
     color: #5a1724;
@@ -146,23 +141,71 @@ a {
     color: #5a1724;
     text-decoration: none;
     font-size: 15px;
+    cursor: pointer;
 }
-
 a:hover {
     text-decoration: underline;
 }
-
+a:focus-visible {
+    outline: 2px solid #5a1724;
+    outline-offset: 4px;
+}
 
 @media (max-width: 768px) {
-
     body {
         padding: 15px;
         background-attachment: scroll;
     }
-
     #cadastro {
         max-width: 450px;
         padding: 30px;
         margin: 20px auto;
+    }
+    input:not([type="radio"]) {
+        max-width: 100%;
+    }
+}
+@media (max-width: 480px) {
+    body {
+        padding: 10px;
+        background-position: center;
+    }
+    #cadastro {
+        width: 100%;
+        max-width: 100%;
+        padding: 25px 18px;
+        margin: 15px auto;
+        border-radius: 15px;
+        font-size: 17px;
+    }
+    input:not([type="radio"]) {
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+    }
+    .marcador {
+        padding: 10px;
+        font-size: 12px;
+        margin: 4px 0;
+    }
+    .indicador {
+        height: 35px;
+    }
+    button {
+        width: 100%;
+        max-width: 200px;
+        padding: 13px;
+        font-size: 16px;
+    }
+    a {
+        font-size: 14px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
     }
 }
