@@ -13,6 +13,6 @@ let resposta = confirm("Nossa pagina é destinada para maiores de 18 anos. Você
 if (resposta) {
     alert("Ótimo! Aproveite nossa página!");
 } else {
-   window.location.href = "https://soperj.com.br/alerta-ao-consumo-de-alcool-por-criancas-e-adolescentes/";
+   window.location.href = "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/politicas-sobre-drogas/obid/alcool?utm_source=govbr&utm_medium=referral&utm_campaign=obid";
 }
 
