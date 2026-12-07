@@ -1,4 +1,4 @@
-body{
+﻿body{
   background-color: #faf1dd;
   min-height: 100vh;
   min-height: 100dvh;
@@ -228,12 +228,12 @@ main{
 .botao-comprar{
   height: 76px;
   width: 250px;
-  flex: none;
+  flex: 1;
   background-color: #5a1724;
   color: white;
   border: none;
   font-family: Georgia, serif;
-  font-size: 30px;
+  font-size: 25px;
   cursor: pointer;
 }
 

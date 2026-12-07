@@ -33,13 +33,12 @@ if (quantidade && aumentar && diminuir) {
 
     let unidades = 1;
 
-    // Aumenta a quantidade
+
     aumentar.addEventListener("click", function() {
         unidades++;
         quantidade.textContent = unidades;
     });
 
-    // Diminui a quantidade
     diminuir.addEventListener("click", function() {
 
         if (unidades > 1) {
