@@ -1,8 +1,5 @@
-<<<<<<< HEAD
+
 <!DOCTYPE html>
-=======
-﻿<!DOCTYPE html>
->>>>>>> 2083541bf7d3d1b25a3c9ec153bad3d904d5718f
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
@@ -13,69 +10,73 @@
 </head>
 <body>
     <header>
-    <div class="cabecalho">
-        <div class="topo">
-            <img src="imagens/logo-baccos.png" alt="LOGO DA EMPRESA">
-            <input type="text" placeholder="Hoje eu quero beber..." /> 
-
-              <a href="perfil.html"><img src="imagens/perfilvermelho.png" width="180px"  alt="" ></a>
-        </div>
-        <nav class="navegacao">
-            <hr>
-            <div id="paginas">
-                <a href="index.html">Início</a>
-                <a href="vinhos.html">Vinhos</a>
-                <a href="champanhes.html">Champanhes</a>
-                <a href="espumantes.html">Espumantes</a>
-                <a href="whiskys.html">Whiskys</a>
-                <a href="vodkas.html">Vodkas</a>
-                <a href="licores.html">Licores</a>
-                
+        <div class="cabecalho">
+            <div class="topo">
+                <img src="imagens/logo-baccos.png" alt="LOGO DA EMPRESA">
+                <input type="text" placeholder="Hoje eu quero beber..." />
+                <a href="perfil.html"><img src="imagens/perfilvermelho.png" width="180px" alt=""></a>
             </div>
-            <hr>
-        </nav>
-    </div>
+            <nav class="navegacao">
+                <hr>
+                <div id="paginas">
+                    <a href="index.html">Início</a>
+                    <a href="vinhos.html">Vinhos</a>
+                    <a href="champanhes.html">Champanhes</a>
+                    <a href="espumantes.html">Espumantes</a>
+                    <a href="whiskys.html">Whiskys</a>
+                    <a href="vodkas.html">Vodkas</a>
+                    <a href="licores.html">Licores</a>
+                </div>
+                <hr>
+            </nav>
+        </div>
     </header>
-        
-        <div class="carrossel-container">
-            <div class="carrossel-slides" id="slides">
-                <div class="banner">
-                    <img src="imagens/banner1.png" alt="Banner 1">
-                </div>
 
-                <div class="banner">
-                    <img src="imagens/banner2.png" alt="Banner 2">
-                </div>
-
-                <div class="banner">
-                    <img src="imagens/banner3.jpeg" alt="Banner 2">
-                </div>
+    <div class="carrossel-container">
+        <div class="carrossel-slides" id="slides">
+            <div class="banner">
+                <img src="imagens/banner1.png" alt="Banner 1">
             </div>
-
-            <button class="btn-anterior" type="button" onclick="mudarSlide(-1)" aria-label="Banner anterior">&#10094;</button>
-            <button class="btn-proximo" type="button" onclick="mudarSlide(1)" aria-label="Próximo banner">&#10095;</button>
+            <div class="banner">
+                <img src="imagens/banner2.png" alt="Banner 2">
+            </div>
+            <div class="banner">
+                <img src="imagens/banner3.jpeg" alt="Banner 3">
+            </div>
         </div>
+
+        <button class="btn-anterior" type="button" onclick="mudarSlide(-1)" aria-label="Banner anterior">&#10094;</button>
+        <button class="btn-proximo" type="button" onclick="mudarSlide(1)" aria-label="Próximo banner">&#10095;</button>
+    </div>
 
     <h2>Mais vendidos</h2>
     <hr class="linha"><br>
 
     <div class="maisv">
-       <a href="itens/chandon.html" class="itens" target="_blank" rel="noopener noreferrer">
-            <img src="img_bebidas/ARMAND BRIG.jpeg">
+
+        <a href="itens/chandon.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/ARMAND BRIG.jpeg" alt="BEBIDA ARMAND">
             <h4 id="produtos">ARMAND DE BRIGNAC</h4>
             <p class="descriçao">França | 750 ml</p>
             <p class="preco">R$ 3.143,97</p>
         </a>
 
+        <a href="itens/chandon.html" class="itens">
+            <img src="img_bebidas/Chandon.jpeg" alt="BEBIDA CHANDON">
+            <h4 id="produtos">CHANDON</h4>
+            <p class="descriçao">Escócia | 750 ml</p>
+            <p class="preco">R$ 136,80</p>
+        </a>
+
         <a href="itens/ferraribrut.html" class="itens" target="_blank" rel="noopener noreferrer">
-            <img src="img_bebidas/Ferrari Brut.png">
+            <img src="img_bebidas/Ferrari Brut.png" alt="BEBIDA FERRARI BRUT">
             <h4 id="produtos">FERRARI BRUT</h4>
             <p class="descriçao">Itália | 750 ml</p>
             <p class="preco">R$ 341,42</p>
         </a>
 
         <a href="itens/goldlabel.html" class="itens" target="_blank" rel="noopener noreferrer">
-            <img src="img_bebidas/Gold Label.jpeg">
+            <img src="img_bebidas/Gold Label.jpeg" alt="BEBIDA GOLD LABEL">
             <h4 id="produtos">GOLD LABEL</h4>
             <p class="descriçao">Escócia | 750 ml</p>
             <p class="preco">R$ 236,90</p>
@@ -85,129 +86,128 @@
 
     <br>
     <hr class="linha">
-    
-<div class="tela">
 
-    <a href="itens/chivas18.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/Chivas 18.jpeg">
-        <h4 id="produtos">CHIVAS 18</h4>
-        <p class="descriçao">Escócia | 750 ml</p>
-        <p class="preco">R$ 216,90</p>
-    </a>
+    <div class="tela">
 
-    <a href="itens/lisini-brunello-di-montalcino.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/vin_lisini.webp">
-        <h4 id="produtos">LISINI BRUNELLO DI MONTALCINO</h4>
-        <p class="descriçao">Itália | 750 ml</p>
-        <p class="preco">R$ 699,90</p>
-    </a>
+        <a href="itens/chivas18.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/Chivas 18.jpeg" alt="BEBIDA CHIVAS 18">
+            <h4 id="produtos">CHIVAS 18</h4>
+            <p class="descriçao">Escócia | 750 ml</p>
+            <p class="preco">R$ 216,90</p>
+        </a>
 
-    <a href="itens/la-scolca.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/La Scolca.jpeg">
-        <h4 id="produtos">LA SCOLCA</h4>
-        <p class="descriçao">Itália | 750 ml</p>
-        <p class="preco">R$ 224,00</p>
-    </a>
+        <a href="itens/lisini-brunello-di-montalcino.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/vin_lisini.webp" alt="BEBIDA LISINI">
+            <h4 id="produtos">LISINI BRUNELLO DI MONTALCINO</h4>
+            <p class="descriçao">Itália | 750 ml</p>
+            <p class="preco">R$ 699,90</p>
+        </a>
 
-    <a href="itens/ciroc.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/ciroc.jpeg">
-        <h4 id="produtos">CIROC</h4>
-        <p class="descriçao">França | 750 ml</p>
-        <p class="preco">R$ 130,00</p>
-    </a>
+        <a href="itens/la-scolca.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/La Scolca.jpeg" alt="BEBIDA LA SCOLCA">
+            <h4 id="produtos">LA SCOLCA</h4>
+            <p class="descriçao">Itália | 750 ml</p>
+            <p class="preco">R$ 224,00</p>
+        </a>
 
+        <a href="itens/ciroc.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/ciroc.jpeg" alt="BEBIDA CIROC">
+            <h4 id="produtos">CIROC</h4>
+            <p class="descriçao">França | 750 ml</p>
+            <p class="preco">R$ 130,00</p>
+        </a>
 
-    <a href="itens/absolut.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/Absolut.jpeg">
-        <h4 id="produtos">ABSOLUT VODKA</h4>
-        <p class="descriçao">Suécia | 750 ml</p>
-        <p class="preco">R$ 120,50</p>
-    </a>
+        <a href="itens/absolut.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/Absolut.jpeg" alt="BEBIDA ABSOLUT VODKA">
+            <h4 id="produtos">ABSOLUT VODKA</h4>
+            <p class="descriçao">Suécia | 750 ml</p>
+            <p class="preco">R$ 120,50</p>
+        </a>
 
-    <a href="itens/ballena.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/Ballena.jpeg">
-        <h4 id="produtos">BALLENA</h4>
-        <p class="descriçao">Brasil | 750 ml</p>
-        <p class="preco">R$ 149,99</p>
-    </a>
+        <a href="itens/ballena.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/Ballena.jpeg" alt="BEBIDA BALLENA">
+            <h4 id="produtos">BALLENA</h4>
+            <p class="descriçao">Brasil | 750 ml</p>
+            <p class="preco">R$ 149,99</p>
+        </a>
 
-    <a href="itens/terraza-de-los-andes.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/Terraza de los Andes.jpeg">
-        <h4 id="produtos">TERRAZA DE LOS ANDES</h4>
-        <p class="descriçao">Argentina | 750 ml</p>
-        <p class="preco">R$ 236,60</p>
-    </a>
+        <a href="itens/terraza-de-los-andes.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/Terraza de los Andes.jpeg" alt="BEBIDA TERRAZA">
+            <h4 id="produtos">TERRAZA DE LOS ANDES</h4>
+            <p class="descriçao">Argentina | 750 ml</p>
+            <p class="preco">R$ 236,60</p>
+        </a>
 
-    <a href="itens/fireball.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/fireball.webp">
-        <h4 id="produtos">FIREBALL</h4>
-        <p class="descriçao">Canadá | 750 ml</p>
-        <p class="preco">R$ 109,90</p>
-    </a>
+        <a href="itens/fireball.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/fireball.webp" alt="BEBIDA FIREBALL">
+            <h4 id="produtos">FIREBALL</h4>
+            <p class="descriçao">Canadá | 750 ml</p>
+            <p class="preco">R$ 109,90</p>
+        </a>
 
-    <a href="itens/perinibrut.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/esp_casaperini.png">
-        <h4 id="produtos">CASA PERINI BRUT</h4>
-        <p class="descriçao">Brasil | 750 ml</p>
-        <p class="preco">R$ 68,90</p>
-    </a>
+        <a href="itens/perinibrut.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/esp_casaperini.png" alt="BEBIDA CASA PERINI">
+            <h4 id="produtos">CASA PERINI BRUT</h4>
+            <p class="descriçao">Brasil | 750 ml</p>
+            <p class="preco">R$ 68,90</p>
+        </a>
 
-    <a href="itens/veuveclicqout.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/cham_ veuve.jpeg">
-        <h4 id="produtos">VEUVE CLICQUOT BRUT</h4>
-        <p class="descriçao">Reims | 750 ml</p>
-        <p class="preco">R$ 499,00</p>
-    </a>
+        <a href="itens/veuveclicqout.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/cham_ veuve.jpeg" alt="BEBIDA VEUVE">
+            <h4 id="produtos">VEUVE CLICQUOT BRUT</h4>
+            <p class="descriçao">Reims | 750 ml</p>
+            <p class="preco">R$ 499,00</p>
+        </a>
 
-    <a href="itens/ballantines_finest.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/whys_ballantines.jpeg">
-        <h4 id="produtos">BALLANTINE'S FINEST</h4>
-        <p class="descriçao">Escócia | 750 ml</p>
-        <p class="preco">R$ 79,90</p>
-    </a>
+        <a href="itens/ballantines_finest.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/whys_ballantines.jpeg" alt="BEBIDA BALLANTINES">
+            <h4 id="produtos">BALLANTINE'S FINEST</h4>
+            <p class="descriçao">Escócia | 750 ml</p>
+            <p class="preco">R$ 79,90</p>
+        </a>
 
-    <a href="itens/greygoose.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/grey goose.jpeg">
-        <h4 id="produtos">GREY GOOSE</h4>
-        <p class="descriçao">França | 750 ml</p>
-        <p class="preco">R$ 180,00</p>
-    </a>
+        <a href="itens/greygoose.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/grey goose.jpeg" alt="BEBIDA GREY">
+            <h4 id="produtos">GREY GOOSE</h4>
+            <p class="descriçao">França | 750 ml</p>
+            <p class="preco">R$ 180,00</p>
+        </a>
 
-    <a href="itens/chateau_petrus.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/vin_Petrus.webp">
-        <h4 id="produtos">CHÂTEAU PÉTRUS</h4>
-        <p class="descriçao">França | 750 ml</p>
-        <p class="preco">R$ 25.000</p>
-    </a>
+        <a href="itens/chateau_petrus.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/vin_Petrus.webp" alt="BEBIDA CHATEU">
+            <h4 id="produtos">CHÂTEAU PÉTRUS</h4>
+            <p class="descriçao">França | 750 ml</p>
+            <p class="preco">R$ 25.000</p>
+        </a>
 
-    <a href="itens/jackdaniels.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/whis_jackdaniels.jpeg">
-        <h4 id="produtos">JACK DANIEL'S</h4>
-        <p class="descriçao">Estados Unidos | 1000 ml</p>
-        <p class="preco">R$ 139,90</p>
-    </a>
+        <a href="itens/jackdaniels.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/whis_jackdaniels.jpeg" alt="BEBIDA JACK DANIELS">
+            <h4 id="produtos">JACK DANIEL'S</h4>
+            <p class="descriçao">Estados Unidos | 1000 ml</p>
+            <p class="preco">R$ 139,90</p>
+        </a>
 
-    <a href="itens/merlot-vale-dos-vinhedos.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/vin_peculiare.jpeg">
-        <h4 id="produtos">MERLOT DO VALE DOS VINHEDOS</h4>
-        <p class="descriçao">Brasil | 750 ml</p>
-        <p class="preco">R$ 144,90</p>
-    </a>
+        <a href="itens/merlot-vale-dos-vinhedos.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/vin_peculiare.jpeg" alt="BEBIDA MERLOT">
+            <h4 id="produtos">MERLOT DO VALE DOS VINHEDOS</h4>
+            <p class="descriçao">Brasil | 750 ml</p>
+            <p class="preco">R$ 144,90</p>
+        </a>
 
-    <a href="itens/belvedere-pure.html" class="itens" target="_blank" rel="noopener noreferrer">
-        <img src="img_bebidas/Belvedere Pure.jpeg" alt="Belvedere Pure">
-        <h4 id="produtos">BELVEDERE PURE</h4>
-        <p class="descriçao">Polônia | 750 ml</p>
-        <p class="preco">R$ 39,90</p>
-    </a>
+        <a href="itens/belvedere-pure.html" class="itens" target="_blank" rel="noopener noreferrer">
+            <img src="img_bebidas/Belvedere Pure.jpeg" alt="Belvedere Pure">
+            <h4 id="produtos">BELVEDERE PURE</h4>
+            <p class="descriçao">Polônia | 750 ml</p>
+            <p class="preco">R$ 39,90</p>
+        </a>
 
-</div>
+    </div>
+
     <hr>
+
     <footer class="rodape-buscar">
     </footer>
-
 
     <script src="JS/principal.js"></script>
 </body>
 </html>
-
