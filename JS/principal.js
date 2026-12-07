@@ -16,3 +16,4 @@ if (resposta) {
    window.location.href = "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/politicas-sobre-drogas/obid/alcool?utm_source=govbr&utm_medium=referral&utm_campaign=obid";
 }
 
+
